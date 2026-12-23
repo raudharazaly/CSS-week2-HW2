@@ -1,0 +1,120 @@
+body{
+  font-family: Arial, Helvetica, Sans-serif;
+  font-size: 16px;
+  background-color: #F5EDE4; /*very light brown*/
+  color: #44352F; /*font color brown*/
+  padding:10px; /*inside space between elements*/
+  margin:20px; /*outside space*/
+}
+
+header{
+  background-color:#365C43; /*light green*/
+  padding:1px;
+  margin:0px
+}
+
+nav{
+  background-color: #294936; /*dark green*/
+  text-align:center;
+  padding: 1px;
+  margin: 0px;
+}
+
+main{
+  background-color:#FFF8F0; 
+  font-size:18px;
+  padding: 20px;
+}
+
+/* nav hyperlinks */
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #f28508;
+}
+
+/* general hyperlinks */
+a {
+  color: #A04432;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #713B32;
+  text-decoration: underline;
+}
+
+/* footer hyperlinks */
+footer a {
+  color:white;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #f28508;
+}
+
+/*homepage*/
+.homepage {
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.homepage img {
+  width: 40%;
+  height: auto;
+}
+
+/*neighborhood*/
+.neighborhood {
+  text-align:center;
+}
+
+.neighborhood img{
+  width: 300px;
+  height: auto;
+  object-fit:cover;
+  display: inline-block;
+  margin: 10px;
+}
+
+/*parks*/
+.parks {
+  text-align:center;
+}
+
+.parks img{
+  width: 300px;
+  height: auto;
+  object-fit:cover;
+  display: inline-block;
+  margin: 10px;
+}
+
+li{
+  display: inline-block;
+  width: 30%;
+}
+
+h1{
+  text-align: center;
+  font-family: Georgia, Serif;
+  color:white;
+}
+
+p{
+  line-height: 1.5;
+}
+
+footer{
+  background-color: #294936;
+  color:white;
+  font-size: 15px;
+  text-align:center;
+  padding: 1px;
+  clear: both;
+}
