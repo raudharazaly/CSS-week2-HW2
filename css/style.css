@@ -9,7 +9,7 @@ body{
 
 header{
   background-color:#294936; /*light green*/
-  padding:1px;
+  padding:5px;
   margin:0px;
   text-align: center;
 }
@@ -28,7 +28,7 @@ nav img {
   width: 10%;
   height: auto;
   position: absolute;
-  right: -20px;
+  right: 10px;
   top: 20px;
 }
 
@@ -146,6 +146,15 @@ li{
   width: 30%;
 }
 */
+
+a:focus {
+  outline: 2px solid orange;
+}
+
+.skip-link {
+  display: inline-block;
+  margin-bottom: 20px;
+}
 
 h1{
   text-align: center;
